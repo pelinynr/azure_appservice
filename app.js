@@ -36,7 +36,7 @@ app.get("/", (req, res) => {
       <div class="card">
         <h1>Pelin YENER</h1>
         <p>Öğrenci No: 231001053</p>
-        <p>Azure App Service + GitHub Actions CI/CD Lab</p>
+        <p> Render Web App Service + GitHub Actions CI/CD Lab</p>
       </div>
     </body>
     </html>
